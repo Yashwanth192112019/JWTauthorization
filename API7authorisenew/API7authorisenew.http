@@ -1,0 +1,6 @@
+@API7authorisenew_HostAddress = http://localhost:5177
+
+GET {{API7authorisenew_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
